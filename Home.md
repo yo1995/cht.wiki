@@ -2,4 +2,4 @@
 
 To view my presentations, please choose the categories you like.
 
-[my gh-page](https://yo1995.github.io/cht/)
+[ma gh-page et maintenant un blog du mien](https://yo1995.github.io/)
